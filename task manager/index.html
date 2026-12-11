@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+</head>
+<body>
+    <header>
+        <h1>Task manager</h1>
+
+        <nav>
+            <a href="#dashbord.html">Dashboard</a>
+            <a href="#mytask">My Taks</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+<img src="asset/task.jpg" width="100" height="100">
+        <section>
+            <section>
+                <h2>Dashboard Overview</h2>
+                <p>Welocme to Task</p>
+                <ul>
+                    <li>Total Tasks: 15</li>
+                    <li>Completed Tasks: 7</li>
+                    <li>Pending Tasks: 5</li>
+                    <li>Overdue Tasks: 3</li>
+                </ul>
+            </section>
+
+            <section>
+                <form>
+                    <label for="task">Task title: </label>
+                    <input type="text" id="task" name="Task title" required><br><br>
+
+                    <label for="description">Description:</label><br><br>
+                    <textarea rows="10" cols="50"
+                        style="resize: none;"
+                        id="description"
+                        placeholder="Describe your task"
+                        name="description">
+
+                    </textarea><br><br>
+
+                    <label for="due-date">Due Date:</label>
+                    <input type="date" id="due-date" name="due-date" required>
+
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority">
+                        <option value="">Select Priority</option>
+                        <option value="low-priority">Low</option>
+                        <option value="medium-priority">Medium</option>
+                        <option value="high-priority">High</option>
+                    </select>
+
+                    <label for="category">Category:</label>
+                    <select id="categories" name="categories">
+                        <option value="">Select category</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Education">Education</option>
+                        <option value="Work">Work</option>
+                        <option value="Health">Health</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="status">Status:</label>
+                    <select id="current-status" name="current-status">
+                        <option value="">Current Status</option>
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+
+                    <br>
+                    <input type="checkbox" id="set-remainder" name="set-remainder">
+                    <label for="remainder"> remainder</label>
+
+                    <button type="submit">Create Task</button>
+                </form>
+            </section>
+        </section>
+
+        <section id="mytask">
+            <h2>Tasks list</h2>
+
+            <form>
+                <label for="task-search">Tasks:</label>
+                <input type="text" id="task-search" placeholder="search by task name" name="task-search">
+
+                <label for="category-filter">Category:</label>
+                <select id="category-filter" name="Catergory">
+                    <option value="">All categories</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Education">Education</option>
+                    <option value="Work">Work</option>
+                    <option value="Health">Health</option>
+                    <option value="Other">Other</option>
+                </select>
+
+
+                <label for="status-filter">Status:</label>
+                <select id="status-filter">
+                    <option value="">All statuses</option>
+                    <option value="pending">Pending</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="completed">Completed</option>
+                </select>
+
+                <button type="submit">Filter</button>
+            </form>
+
+           <table >
+    <caption>My task list</caption>
+    <tr>
+        <th>Task title</th>
+        <th>Description</th>
+        <th>Due date</th>
+        <th>Priority</th>
+        <th>Category</th>
+        <th>Current status</th>
+        <th>Completion</th>
+        <th colspan="2">Actions</th>
+    </tr>
+    <tr>
+        <td>Read a book</td>
+        <td>Read one chapter.</td>
+        <td>13-12-2026</td>
+        <td>Medium</td>
+        <td>Personal</td>
+        <td>Pending</td>
+        <td>
+            <input type="checkbox" id="complete-study" name="complete-study">
+            <label for="complete-study">Completed</label>
+        </td>
+        <td><button>Edit</button></td>
+        <td><button>Delete</button></td>
+    </tr>
+    <tr>
+        <td>Study HTML</td>
+        <td>Practice making forms.</td>
+        <td>14-12-2026</td>
+        <td>High</td>
+        <td>Education</td>
+        <td>In progress</td>
+        <td>
+            <input type="checkbox" id="complete-study" name="complete-study">
+            <label for="complete-study">Completed</label>
+        </td>
+        <td><button>Edit</button></td>
+        <td><button>Delete</button></td>
+    </tr>
+    <tr>
+        <td>Go for a walk</td>
+        <td>Walk for 30 minutes.</td>
+        <td>15-12-2026</td>
+        <td>Low</td>
+        <td>Health</td>
+        <td>Pending</td>
+        <td>
+            <input type="checkbox" id="complete-study" name="complete-study">
+            <label for="complete-study">Completed</label>
+        </td>
+        <td><button>Edit</button></td>
+        <td><button>Delete</button></td>
+    </tr>
+    <tr>
+        <td>Finish homework</td>
+        <td>Complete the math exercises.</td>
+        <td>16-12-2026</td>
+        <td>High</td>
+        <td>Education</td>
+        <td>In progress</td>
+        <td>
+            <input type="checkbox" id="complete-study" name="complete-study">
+            <label for="complete-study">Completed</label>
+        </td>
+        <td><button>Edit</button></td>
+        <td><button>Delete</button></td>
+    </tr>
+    <tr>
+        <td>Prepare a report</td>
+        <td>Write the weekly work report.</td>
+        <td>17-12-2026</td>
+        <td>Medium</td>
+        <td>Work</td>
+        <td>Pending</td>
+        <td>
+            <input type="checkbox" id="complete-study" name="complete-study">
+            <label for="complete-study">Completed</label>
+        </td>
+        <td><button>Edit</button></td>
+        <td><button>Delete</button></td>
+    </tr>
+</table>
+       </section>
+
+<section id="categories">
+    <h2>Task Categories</h2>
+    <article>
+        <h3>Personal</h3>
+        <p>Daily activities and Personal responsiblities.</p>
+        <p>example:Cleaning your room</p>
+    </article>
+    <article>
+        <h3>Education</h3>
+        <p>Assignments,studying and academic activities.</p>
+        <p>example:Reviewing class notes</p>
+    </article>
+    <article>
+        <h3>Work</h3>
+        <p>professional tasks and work related.</p>
+        <p>example:Attending a meeting</p>
+    </article>
+    <article>
+        <h3>Health</h3>
+        <p>fitness,exercise</p>
+        <p>example:Drinking enough water</p>
+    </article>
+    <article>
+        <h3>Other</h3>
+        <p>Activities that do not belong to other categories.</p>
+        <p>example:Buying a gift</p>
+    </article>
+</section>
+<section id="about">
+            <h2>About Task manager</h2>
+            <p>Task manager is a personal task management application designed to help users organize their daily activities and track their progress.</p>
+        </section>
+    </main>
+
+    <footer>
+        
+        <h2>Task manager</h2>
+        <p>Developed by feruza dino kedir</p>
+        <p>
+            Github:
+           <a href="https://github.com/feruza-kk">feruza-kk</a>
+        </p>
+        <a>
+            Contact:
+            <a href="mailto:feruzauu088@gmail.com">send email</a>
+        </a>
+        <p>&copy 2026,All rights reserved.</p>
+        
+    </footer>
+</body>
+</html>
