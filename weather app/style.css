@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #64a5fa, #acb6e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.weather-container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.weather-container h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.weather-container > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box input:focus {
+    border-color: #4a90e2;
+}
+
+.search-box button {
+    padding: 13px 18px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-box button:hover {
+    background: #357abd;
+}
+
+#message {
+    margin-top: 15px;
+    color: #e74c3c;
+    font-size: 14px;
+}
+
+.weather-info {
+    margin-top: 25px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+#temperature {
+    font-size: 45px;
+    color: #333;
+}
+
+#description {
+    color: #777;
+    margin: 10px 0 25px;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.detail-box {
+    flex: 1;
+    background: #f1f6fc;
+    padding: 18px 8px;
+    border-radius: 12px;
+}
+
+.detail-box h3 {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.detail-box p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+@media (max-width: 400px) {
+    .details {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+}
