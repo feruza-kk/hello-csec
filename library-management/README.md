@@ -11,7 +11,7 @@
 
 [screenshots/create-book.jpg](https://github.com/feruza-kk/hello-csec/blob/main/library-management/screenshots/create-book.jpg)
 
-[screenshots/list-books.jpg]([url](https://github.com/feruza-kk/hello-csec/blob/main/library-management/screenshots/lists-book.jpg))
+[screenshots/list-books.jpg](https://github.com/feruza-kk/hello-csec/blob/main/library-management/screenshots/list-books.jpg)
 [screenshots/update-book.jpg](https://github.com/feruza-kk/hello-csec/blob/main/library-management/screenshots/update-book.jpg)
 [screenshots/delete-book.jpg](https://github.com/feruza-kk/hello-csec/blob/main/library-management/screenshots/delete-book.jpg)
 
