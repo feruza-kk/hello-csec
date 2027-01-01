@@ -10,7 +10,7 @@
 
 (screenshots/patch-member.jpg)
 
-(screenshots/create-book.jpg)
+([screenshots/create-book.jpg]([url](https://github.com/feruza-kk/hello-csec/blob/main/library-management/screenshots/create-book.jpg)))
 
 (screenshots/list-books.jpg)
 
